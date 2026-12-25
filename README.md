@@ -6,11 +6,19 @@ I spent nearly six years working on Ceph and Gluster escalations before moving i
 
 I work with OpenShift and Kubernetes, automate across Linux and Windows with Ansible, and advise teams on software provenance and AI workload isolation.
 
-## What happens before the first token?
+## Lab 001 · NVIDIA NOCA on RHEL 10
 
-That’s the question behind my next lab. When a model starts cold, how much of the wait comes from reading the weights off disk?
+The supervisor passed its health check over SSH. Under systemd the exact same probe failed. I tested four Podman builds on one VM and traced the difference to the way the runtime handled an OOM adjustment.
 
-I’ll start with one Linux VM and a small model. I’ll measure startup time separately from request latency, track disk reads, and compare a fresh process with a model already in memory. A fresh process can still benefit from the filesystem cache.
+```console
+mmuir@n0c4:~/noca-lab$ noca sandbox status lite-003 | tee results/lite-003-status.txt
+Sandbox:    lite-003
+State:      ready
+Interface:  lite
+Parser:     disabled
+```
+
+[Read the study](labs/001/) · [Review the 11 samples](labs/001/health.csv) · [Field notes](https://mosesmuir.com/notes/)
 
 ## `$ cat origins.txt`
 
