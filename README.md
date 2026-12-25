@@ -2,9 +2,13 @@
 
 Senior Solutions Architect at Red Hat · California
 
-I spent nearly six years working on Ceph and Gluster escalations before moving into enterprise architecture. These days I help enterprise teams decide what to modernize, what to automate, and what’s worth leaving alone.
+I joined Red Hat in 2013, spending nearly six years handling technical escalations before moving into enterprise architecture in 2019. My background spans Red Hat Enterprise Linux, high-availability clustering, distributed storage with Ceph and Gluster, and systems lifecycle management with Red Hat Satellite.
 
-I work with OpenShift and Kubernetes, automate across Linux and Windows with Ansible, and advise teams on software provenance and AI workload isolation.
+My early work in edge computing included railroad deployments and support for telecommunications infrastructure, alongside experience with Apache Kafka messaging and distributed systems.
+
+Today I help enterprise customers design, deploy and harden infrastructure, navigate support lifecycles and modernize existing environments. My work spans OpenShift, Kubernetes, OpenShift Virtualization and Ansible Automation Platform, including multi-cluster management with Advanced Cluster Management (ACM) and container security with Advanced Cluster Security (ACS).
+
+My independent research focuses on AI infrastructure, agent isolation, software provenance and the operational security of emerging AI workloads.
 
 ## Lab 001 · NVIDIA NOCA on RHEL 10
 
